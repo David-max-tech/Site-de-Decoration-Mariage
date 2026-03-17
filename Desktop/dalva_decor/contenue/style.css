@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #74ebd5,#9f00ff);
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/*contenneur de recherche*/
+.nav-extra {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.search-box{
+    position: relative;
+}
+.search-box input {
+    padding: 6px 30px 6px 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+.search-box i{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #848080;
+}
+.user-icon{
+    font-size: 20px;
+    cursor: pointer;
+    color:white;
+}
+
+header {
+    padding: 41px;
+    border-radius: 12px;
+    background:linear-gradient( 135deg, #6ec6ff, #8e2de2);
+    background-size: cover;
+    background-position: center;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+header nav ul li a {
+    color: greenyellow;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+#services .service-box {
+    border: 3px solid rgb(209, 201, 201);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 13px;
+}
+
+.gallery-image {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gallery-image img {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+.site-footer {
+    background-color: #111;
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+}
+.center{
+    align-items: center;
+    border-radius: 50px;
+}
+   
+.site-footer p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.footer-links {
+    margin-top: 15px;
+}
+
+.footer-links a {
+    color:greenyellow;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+ 
